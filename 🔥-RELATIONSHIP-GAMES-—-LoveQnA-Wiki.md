@@ -113,3 +113,19 @@ Reaches out after long silence to test availability or emotional attachment.
 
 Closure Manipulation  
 Uses “closure” conversations to reopen emotional access.
+
+---
+
+### 🔗 Navigation
+- [[Home]]
+- [[Wiki Outline]]
+- [[Relationship Truisms]]
+- [[Relationship Crimes]]
+- [[Relationship Patterns]]
+- [[Relationship Tests]]
+- [[Relationship Games]]
+- [[Relationship Quotes]]
+- [[Relationship Quips]]
+- [[Emotional Survival Systems]]
+- [[Relationship Stages]]
+
