@@ -1,36 +1,53 @@
-LOVEQnA WIKI — SIDEBAR
+LOVEQnA WIKI — SIDEBAR  
 The Relationship Codex
 
-📘 Main Pages
-[[Home]]
-[[Wiki Outline]]
+---
 
-📚 Core Sections
-[[Relationship Truisms — LoveQnA Wiki]]
-[[Relationship Crimes — LoveQnA Wiki]]
-[[Relationship Tests — LoveQnA Wiki]]
-[[Relationship Games — LoveQnA Wiki]]
-[[Relationship Quotes — LoveQnA Wiki]]
-[[Relationship Quips — LoveQnA Wiki]]
-[[Relationship Patterns — LoveQnA Wiki]]
-[[Relationship Laws — LoveQnA Wiki]]
-[[Relationship Dynamics — LoveQnA Wiki]]
-[[Relationship Archetypes — LoveQnA Wiki]]
-[[Emotional Survival Systems — LoveQnA Wiki]]
+📘 **Main Pages**  
+[[Home]]  
+[[Sitemap]]  
+
+---
+
+📚 **Core Sections**  
+[[Relationship Truisms — LoveQnA Wiki]]  
+[[Relationship Crimes — LoveQnA Wiki]]  
+[[Relationship Tests — LoveQnA Wiki]]  
+[[Relationship Games — LoveQnA Wiki]]  
+[[Relationship Quotes — LoveQnA Wiki]]  
+[[Relationship Quips — LoveQnA Wiki]]  
+[[Relationship Patterns — LoveQnA Wiki]]  
+[[Relationship Laws — LoveQnA Wiki]]  
+[[Relationship Dynamics — LoveQnA Wiki]]  
+[[Relationship Archetypes — LoveQnA Wiki]]  
+[[Emotional Survival Systems — LoveQnA Wiki]]  
 [[Relationship Stages — LoveQnA Wiki]]
 
-🧭 Navigation
-[[About the Wiki]]
-[[How to Use This Codex]]
-[[Glossary]]
+---
+
+🧭 **Navigation**  
+[[About the Wiki]]  
+[[How to Use This Codex]]  
+[[Glossary]]  
 [[Library Homepage]]
 
-🛠️ Tools & Frameworks
-[[Pattern Recognition Toolkit]]
-[[Compatibility Framework]]
-[[Red Flag Taxonomy]]
+---
+
+🛠️ **Tools & Frameworks**  
+[[Pattern Recognition Toolkit]]  
+[[Compatibility Framework]]  
+[[Red Flag Taxonomy]]  
 [[Attraction Mechanics]]
 
-📝 Development
-[[Planned Pages]]
+---
+
+📝 **Development**  
+[[Planned Pages]]  
 [[Updates & Changelog]]
+
+---
+
+🌐 **Lucky Pikas Network**  
+[Lucky Pikas Blog](https://luckypikas.blogspot.com/)  
+[Dynasty & Legacy](https://dynastyandlegacy.blogspot.com/)  
+[Vibe Control](https://vibe-control.blogspot.com/)
