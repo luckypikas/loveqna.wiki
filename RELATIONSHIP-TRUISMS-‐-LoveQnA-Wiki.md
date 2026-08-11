@@ -175,3 +175,23 @@ Peace is the proof.
 
 50. Love is simple — people are complicated.
 The relationship is easy when the people are ready.
+
+---
+
+### 🔗 Navigation
+- [[Home]]
+- [[Wiki Outline]]
+- [[Relationship Truisms]]
+- [[Relationship Crimes]]
+- [[Relationship Patterns]]
+- [[Relationship Tests]]
+- [[Relationship Games]]
+- [[Relationship Quotes]]
+- [[Relationship Quips]]
+- [[Emotional Survival Systems]]
+- [[Relationship Stages]]
+
+LoveQnA Wiki — The Relationship Codex  
+© Lucky Pikas — Built for clarity, truth, and emotional intelligence.
+
+
