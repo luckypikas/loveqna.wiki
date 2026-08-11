@@ -113,3 +113,22 @@ Uses breakups as catalysts for growth, reflection, and pattern correction.
 
 Replacement Pattern  
 Moves quickly to a new partner to avoid emotional discomfort or self‑reflection.
+
+---
+
+### 🔗 Navigation
+- [[Home]]
+- [[Wiki Outline]]
+- [[Relationship Truisms]]
+- [[Relationship Crimes]]
+- [[Relationship Patterns]]
+- [[Relationship Tests]]
+- [[Relationship Games]]
+- [[Relationship Quotes]]
+- [[Relationship Quips]]
+- [[Emotional Survival Systems]]
+- [[Relationship Stages]]
+
+LoveQnA Wiki — The Relationship Codex  
+© Lucky Pikas — Built for clarity, truth, and emotional intelligence.
+
