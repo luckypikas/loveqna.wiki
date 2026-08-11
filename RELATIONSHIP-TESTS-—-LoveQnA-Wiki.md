@@ -88,3 +88,23 @@ Determines whether past wounds still influence current choices.
 
 Relationship Readiness Test  
 Evaluates whether emotional, mental, and lifestyle conditions support a new relationship.
+
+---
+
+### 🔗 Navigation
+- [[Home]]
+- [[Wiki Outline]]
+- [[Relationship Truisms]]
+- [[Relationship Crimes]]
+- [[Relationship Patterns]]
+- [[Relationship Tests]]
+- [[Relationship Games]]
+- [[Relationship Quotes]]
+- [[Relationship Quips]]
+- [[Emotional Survival Systems]]
+- [[Relationship Stages]]
+
+LoveQnA Wiki — The Relationship Codex  
+© Lucky Pikas — Built for clarity, truth, and emotional intelligence.
+
+
