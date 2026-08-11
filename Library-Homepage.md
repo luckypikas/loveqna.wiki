@@ -326,22 +326,43 @@ LoveQnA Bot (NOLA)
 
 Lucky Pikas Studios
 
----
-
 ### 🔗 Navigation
+
+📘 **Main Pages**
 - [[Home]]
-- [[Wiki Outline]]
-- [[Relationship Truisms]]
-- [[Relationship Crimes]]
-- [[Relationship Patterns]]
-- [[Relationship Tests]]
-- [[Relationship Games]]
-- [[Relationship Quotes]]
-- [[Relationship Quips]]
-- [[Emotional Survival Systems]]
-- [[Relationship Stages]]
+- [[Sitemap]]
+- [[About the Wiki]]
+- [[How to Use This Codex]]
+
+📚 **Core Sections**
+- [[Relationship Truisms — LoveQnA Wiki]]
+- [[Relationship Crimes — LoveQnA Wiki]]
+- [[Relationship Patterns — LoveQnA Wiki]]
+- [[Relationship Tests — LoveQnA Wiki]]
+- [[Relationship Games — LoveQnA Wiki]]
+- [[Relationship Quotes — LoveQnA Wiki]]
+- [[Relationship Quips — LoveQnA Wiki]]
+- [[Relationship Laws — LoveQnA Wiki]]
+- [[Relationship Dynamics — LoveQnA Wiki]]
+- [[Relationship Archetypes — LoveQnA Wiki]]
+- [[Emotional Survival Systems — LoveQnA Wiki]]
+- [[Relationship Stages — LoveQnA Wiki]]
+
+📚 **Library & Resources**
+- [LoveQnA Library](https://luckypikas.github.io/loveqna/)
+- [LoveQnA Library Homepage](https://luckypikas.github.io/loveqna/)
+- [Lucky Pikas Blog](https://luckypikas.blogspot.com/)
+- [LoveQnA Blog](https://loveqna.blogspot.com/)
+- [Vibe Control](https://vibe-control.blogspot.com/)
+- [Dynasty & Legacy](https://dynastyandlegacy.blogspot.com/)
+
+🤖 **LoveQnA Bot**
+- [NOLA — LoveQnA Bot](https://poe.com/NOLA-LoveQnA)
+
+📘 **Wiki Homepage**
+- https://github.com/luckypikas/loveqna/wiki
+
+---
 
 LoveQnA Wiki — The Relationship Codex  
 © Lucky Pikas — Built for clarity, truth, and emotional intelligence.
-
-
