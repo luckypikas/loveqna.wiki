@@ -7,174 +7,115 @@ They are patterns — repeatedly observed, psychologically consistent, and emoti
 
 These are the laws of reality that govern modern love.
 
-⭐ I. Effort & Attraction Truisms
-1. Attraction follows effort.
-If effort drops, attraction drops.
-If effort rises, attraction rises.
+I. Effort & Attraction Truisms
+Attraction follows effort.
 
-2. Consistency is the real love language.
-Anyone can be charming for a week.
-Consistency is character.
+Consistency is the real love language.
 
-3. If they wanted to, they would.
-People make time for what they value.
+If they wanted to, they would.
 
-4. Interest without action is fantasy.
-If they don’t act on it, it doesn’t exist.
+Interest without action is fantasy.
 
-5. Effort is louder than words.
-Words are promises.
-Effort is proof.
+Effort is louder than words.
 
-⭐ II. Red Flag & Pattern Truisms
-6. Red flags don’t turn green.
-They turn into consequences.
+II. Red Flag & Pattern Truisms
+Red flags don’t turn green.
 
-7. Patterns repeat until interrupted.
-People don’t change — patterns do.
+Patterns repeat until interrupted.
 
-8. Mixed signals are a clear signal.
-Confusion is communication.
+Mixed signals are a clear signal.
 
-9. When someone shows you who they are, believe it.
-The first pattern is the real pattern.
+When someone shows you who they are, believe it.
 
-10. Avoidance is an answer.
-Silence is a message.
+Avoidance is an answer.
 
-⭐ III. Trust & Loyalty Truisms
-11. Trust grows slowly and breaks instantly.
-Rebuilding trust is harder than building it.
+III. Trust & Loyalty Truisms
+Trust grows slowly and breaks instantly.
 
-12. Cheating is a symptom, not a cause.
-It reveals the real problem.
+Cheating is a symptom, not a cause.
 
-13. Loyalty is proven in small moments.
-Big moments are rare.
-Small moments are constant.
+Loyalty is proven in small moments.
 
-14. Respect is the foundation of love.
-Without respect, love collapses.
+Respect is the foundation of love.
 
-15. A partner who protects your heart protects the relationship.
-Safety is love.
+A partner who protects your heart protects the relationship.
 
-⭐ IV. Communication Truisms
-16. Communication is not talking — it’s understanding.
-Talking without understanding is noise.
+IV. Communication Truisms
+Communication is not talking — it’s understanding.
 
-17. People communicate through behavior more than words.
-Behavior is the real language.
+People communicate through behavior more than words.
 
-18. The truth comes out in patterns, not conversations.
-Watch what they do repeatedly.
+The truth comes out in patterns, not conversations.
 
-19. Emotional honesty is rare but priceless.
-Most people hide their real feelings.
+Emotional honesty is rare but priceless.
 
-20. The person who avoids hard conversations creates hard relationships.
-Avoidance builds resentment.
+The person who avoids hard conversations creates hard relationships.
 
-⭐ V. Compatibility Truisms
-21. Chemistry cannot fix incompatibility.
-Attraction is not alignment.
+V. Compatibility Truisms
+Chemistry cannot fix incompatibility.
 
-22. Love is not enough — compatibility is.
-Love without compatibility becomes conflict.
+Love is not enough — compatibility is.
 
-23. Values determine longevity.
-Shared values outlast shared feelings.
+Values determine longevity.
 
-24. You can’t build a future with someone who avoids the present.
-Future talk means nothing without present effort.
+You can’t build a future with someone who avoids the present.
 
-25. The right person feels easy.
-Compatibility feels peaceful, not dramatic.
+The right person feels easy.
 
-⭐ VI. Emotional Safety Truisms
-26. People open up where they feel safe.
-Safety creates vulnerability.
+VI. Emotional Safety Truisms
+People open up where they feel safe.
 
-27. Emotional neglect is louder than emotional abuse.
-Silence hurts more than shouting.
+Emotional neglect is louder than emotional abuse.
 
-28. A partner who calms your nervous system is a keeper.
-Peace is attraction.
+A partner who calms your nervous system is a keeper.
 
-29. Love grows where people feel seen.
-Validation is connection.
+Love grows where people feel seen.
 
-30. Emotional safety is the foundation of intimacy.
-Without safety, intimacy is impossible.
+Emotional safety is the foundation of intimacy.
 
-⭐ VII. Breakup & Healing Truisms
-31. Breakups reveal the truth the relationship hid.
-Distance exposes reality.
+VII. Breakup & Healing Truisms
+Breakups reveal the truth the relationship hid.
 
-32. People don’t miss you — they miss how you made them feel.
-Feelings are the attachment.
+People don’t miss you — they miss how you made them feel.
 
-33. Closure is self‑created, not given.
-Waiting for closure delays healing.
+Closure is self‑created, not given.
 
-34. Healing is not forgetting — it’s understanding.
-Understanding breaks the pattern.
+Healing is not forgetting — it’s understanding.
 
-35. You attract differently when you heal differently.
-Healing changes your type.
+You attract differently when you heal differently.
 
-⭐ VIII. Self‑Worth Truisms
-36. You teach people how to treat you.
-Boundaries are instructions.
+VIII. Self‑Worth Truisms
+You teach people how to treat you.
 
-37. Self‑respect is more attractive than perfection.
-Confidence is magnetic.
+Self‑respect is more attractive than perfection.
 
-38. The wrong person makes you question your worth.
-The right person reminds you of it.
+The wrong person makes you question your worth.
 
-39. You can’t love someone into loving you.
-Love is not persuasion.
+You can’t love someone into loving you.
 
-40. Choosing yourself is the beginning of real love.
-Self‑worth is the foundation.
+Choosing yourself is the beginning of real love.
 
-⭐ IX. Modern Dating Truisms
-41. Attention is cheap — commitment is expensive.
-Anyone can give attention.
-Few give commitment.
+IX. Modern Dating Truisms
+Attention is cheap — commitment is expensive.
 
-42. Social media makes people feel replaceable.
-Options create illusions.
+Social media makes people feel replaceable.
 
-43. People want connection but fear vulnerability.
-Fear blocks intimacy.
+People want connection but fear vulnerability.
 
-44. Most people want love but avoid the work.
-Desire without effort is fantasy.
+Most people want love but avoid the work.
 
-45. The person who chooses you clearly is better than the person who chooses you sometimes.
-Clarity is love.
+The person who chooses you clearly is better than the person who chooses you sometimes.
 
-⭐ X. The Ultimate Truisms
-46. Love is a verb.
-Not a feeling.
-Not a promise.
-Not a fantasy.
+X. The Ultimate Truisms
+Love is a verb.
 
-47. Effort is the currency of love.
-People invest in what they value.
+Effort is the currency of love.
 
-48. Patterns predict the future.
-Not words.
-Not promises.
-Patterns.
+Patterns predict the future.
 
-49. The right relationship feels like coming home.
-Peace is the proof.
+The right relationship feels like coming home.
 
-50. Love is simple — people are complicated.
-The relationship is easy when the people are ready.
+Love is simple — people are complicated.
 
 ---
 
