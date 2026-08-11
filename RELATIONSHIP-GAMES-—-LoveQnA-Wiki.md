@@ -129,3 +129,6 @@ Uses “closure” conversations to reopen emotional access.
 - [[Emotional Survival Systems]]
 - [[Relationship Stages]]
 
+LoveQnA Wiki — The Relationship Codex  
+© Lucky Pikas — Built for clarity, truth, and emotional intelligence.
+
