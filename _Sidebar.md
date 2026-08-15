@@ -21,10 +21,20 @@ The Relationship Codex
 [[Relationship Dynamics — LoveQnA Wiki]]  
 [[Relationship Archetypes — LoveQnA Wiki]]  
 [[Emotional Survival Systems — LoveQnA Wiki]]  
-[[Relationship Stages — LoveQnA Wiki]]
-
+[[Relationship Stages — LoveQnA Wiki]]  
 [[Rejection — LoveQnA Wiki]]
 
+---
+
+🔍 **Forensic Investigations**  
+[[WHY SO MANY RELATIONSHIPS FALL APART (BEYOND MONEY, CHEATING & IRRECONCILABLE DIFFERENCES)]]  
+[[THE FORENSIC VALIDATION — WHY MANY RELATIONSHIPS FALL APART]]  
+
+---
+
+⚖️ **Spiritual Forensics**  
+[[The Proverbial Woman ‐ LoveQnA Wiki]]  
+[[The Proverbial Man ‐ LoveQnA Wiki]]  
 
 ---
 
