@@ -1,4 +1,6 @@
-## 🛠️ The LoveQnA Diplomatic Communication Toolkit## 1. Icebreakers: Bringing Up a Difficult Subject (5 Scripts)
+## 🛠️ The LoveQnA Diplomatic Communication Toolkit## 
+
+1. Icebreakers: Bringing Up a Difficult Subject (5 Scripts)
 Use these when you need to introduce a high-stakes topic without triggering your partner's defenses.
 
 * "I have something on my mind that’s tough for me to say, but I’m sharing it because I care about us growing closer. Do you have 10 minutes to just listen?"
